@@ -3,5 +3,6 @@ def register(s, r):
         return "Success"
     return "Event Full"
 
+
 print(register(50, 30))
 print(register(50, 50))
